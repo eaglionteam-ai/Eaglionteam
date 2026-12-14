@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eaglionteam — Websites & Cinematic AI Video</title>
+<meta name="claude:search" content="Website for Eaglionteam, a studio that designs websites and makes cinematic AI videos. Visitors watch portfolio videos, compare website and video packages, and send a project inquiry. Dark cinematic look with gold accents and serif headings, like a filmmaker portfolio.">
+<meta name="description" content="Eaglionteam is a creative studio that designs premium websites and produces cinematic AI videos for ambitious brands.">
+<meta name="theme-color" content="#0b0b0b">
+<meta property="og:title" content="Eaglionteam — Websites & Cinematic AI Video">
+<meta property="og:description" content="Premium websites and cinematic AI videos for ambitious brands.">
+<meta property="og:image" content="https://eaglionteam.com/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="logo.svg" alt="Eaglionteam logo" width="36" height="34">Eaglionteam</a>
+    <nav class="links" id="links">
+      <a href="#work">Work</a><a href="portfolio.html">Portfolio</a><a href="#services">Services</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Open menu">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="screen">
+    <video class="screen-bg" id="heroVid" autoplay muted loop playsinline preload="auto" poster="hero.jpg" aria-hidden="true"><source src="hero-sm.mp4" type="video/mp4" media="(max-width: 720px)"><source src="hero.mp4" type="video/mp4"></video>
+    <div class="hero-in">
+      <span class="chip">Web design &amp; AI video studio</span>
+      <h1>Brands, <em class="g">reimagined</em></h1>
+      <div class="sub">Eaglionteam</div>
+      <p>We design websites that win trust and produce cinematic AI videos that stop the scroll, so your brand looks as good as it really is.</p>
+      <div class="actions">
+        <a class="btn btn-gold" href="#work"><span class="tri"></span>View our work</a>
+        <button class="btn btn-ghost" data-contact>Start a project</button>
+      </div>
+    </div>
+    <div class="scroll">SCROLL</div>
+  </div>
+</section>
+
+<section class="section" id="work">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Portfolio</span>
+      <h2 class="h2">Selected <em class="g">Works</em></h2>
+      <p class="lead">Websites and AI films, from first idea to final frame.</p>
+    </div>
+
+    <a class="feature rv" href="v/neon-rewind.mp4" data-video="v/neon-rewind.mp4" data-title="Neon Rewind — Music Video">
+      <img src="v/neon-rewind.jpg" alt="Animated singer on a neon city rooftop">
+      <video muted loop playsinline preload="none" data-src="v/neon-rewind.mp4" data-autoplay></video>
+      <span class="play"><span class="tri"></span></span>
+      <div class="meta">
+        <h3>Neon Rewind — An AI Music Video</h3>
+        <div class="tags"><span class="tag">Music Video</span>Animated · AI visuals · Sound on</div>
+      </div>
+    </a>
+
+    <div class="grid3">
+      <a class="card rv" href="v/vault-job.mp4" data-video="v/vault-job.mp4" data-title="The Vault Job" data-vertical>
+        <div class="media"><img src="v/vault-job.jpg" alt="The Vault Job — still frame" loading="lazy"><video muted loop playsinline preload="none" data-src="v/vault-job.mp4"></video><span class="play sm"><span class="tri"></span></span></div>
+        <h3>The Vault Job</h3>
+        <div class="tags"><span class="tag">Short Film</span>AI heist story</div>
+      </a>
+      <a class="card rv" href="v/ai-spokesperson.mp4" data-video="v/ai-spokesperson.mp4" data-title="AI Spokesperson">
+        <div class="media"><img src="v/ai-spokesperson.jpg" alt="AI Spokesperson — still frame" loading="lazy"><video muted loop playsinline preload="none" data-src="v/ai-spokesperson.mp4"></video><span class="play sm"><span class="tri"></span></span></div>
+        <h3>AI Spokesperson</h3>
+        <div class="tags"><span class="tag">UGC Ad</span>Talking presenter</div>
+      </a>
+      <a class="card rv" href="v/gold-dunes.mp4" data-video="v/gold-dunes.mp4" data-title="Gold Dunes">
+        <div class="media"><img src="v/gold-dunes.jpg" alt="Gold Dunes — still frame" loading="lazy"><video muted loop playsinline preload="none" data-src="v/gold-dunes.mp4"></video><span class="play sm"><span class="tri"></span></span></div>
+        <h3>Gold Dunes</h3>
+        <div class="tags"><span class="tag">Fashion Film</span>Editorial art film</div>
+      </a>
+      <a class="card rv" href="v/golden-dessert.mp4" data-video="v/golden-dessert.mp4" data-title="Golden Dessert">
+        <div class="media"><img src="v/golden-dessert.jpg" alt="Golden Dessert — still frame" loading="lazy"><video muted loop playsinline preload="none" data-src="v/golden-dessert.mp4"></video><span class="play sm"><span class="tri"></span></span></div>
+        <h3>Golden Dessert</h3>
+        <div class="tags"><span class="tag">Food Ad</span>Restaurant commercial</div>
+      </a>
+      <a class="card rv" href="v/villa-aurora.mp4" data-video="v/villa-aurora.mp4" data-title="Villa Aurora — Real Estate Promo">
+        <div class="media"><img src="v/villa-aurora.jpg" alt="Villa Aurora — still frame" loading="lazy"><video muted loop playsinline preload="none" data-src="v/villa-aurora.mp4"></video><span class="play sm"><span class="tri"></span></span></div>
+        <h3>Villa Aurora</h3>
+        <div class="tags"><span class="tag">Real Estate</span>Promo with voiceover</div>
+      </a>
+      <a class="card rv" href="v/story-garden.mp4" data-video="v/story-garden.mp4" data-title="Story Garden">
+        <div class="media"><img src="v/story-garden.jpg" alt="Story Garden — still frame" loading="lazy"><video muted loop playsinline preload="none" data-src="v/story-garden.mp4"></video><span class="play sm"><span class="tri"></span></span></div>
+        <h3>Story Garden</h3>
+        <div class="tags"><span class="tag">Kids Animation</span>3D cartoon</div>
+      </a>
+    </div>
+    <p class="note">Hover to preview. Click any piece to watch it with sound.</p>
+    <div class="actions" style="margin-top:28px"><a class="btn btn-gold" href="portfolio.html">See the full portfolio</a></div>
+  </div>
+</section>
+
+<section class="section light" id="services">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">What we do</span>
+      <h2 class="h2">Two crafts. <em class="g">One vision.</em></h2>
+      <p class="lead">Everything your brand needs to look premium online, made by one team.</p>
+    </div>
+    <div class="svc">
+      <article class="svc-card rv">
+        <div class="media"><img src="v/saas-demo.jpg" alt="Software dashboard on a laptop, from our SaaS demo"></div>
+        <div class="svc-body">
+          <div class="num">01 — Digital experiences</div>
+          <h3>Website Design &amp; Development</h3>
+          <p>Fast, beautiful, mobile-ready websites that explain what you do and turn visitors into enquiries.</p>
+          <ul><li>Business sites</li><li>Online stores</li><li>Landing pages</li><li>Portfolios</li></ul>
+          <a class="btn btn-ghost" href="#pricing" data-tab="web">See website prices</a>
+        </div>
+      </article>
+      <article class="svc-card rv">
+        <div class="media"><img src="v/neon-rewind.jpg" alt="Still from our Neon Rewind music video"></div>
+        <div class="svc-body">
+          <div class="num">02 — Visual storytelling</div>
+          <h3>Cinematic AI Video</h3>
+          <p>Ads, brand films and social videos made with the latest AI tools, scripted and edited like real cinema.</p>
+          <ul><li>Product ads</li><li>Brand films</li><li>Music videos</li><li>Social reels</li></ul>
+          <a class="btn btn-ghost" href="#pricing" data-tab="video">See video prices</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section light" id="about" style="padding-top:20px">
+  <div class="wrap about">
+    <div class="portrait rv">
+      <div class="ph"><img src="v/vault-job.jpg" alt="Still from our short film The Vault Job"></div>
+      <span class="badge">Est. Nigeria · Working worldwide</span>
+    </div>
+    <div class="rv">
+      <span class="eyebrow">About</span>
+      <h2 class="h2">The future of your brand is <em class="g">now</em></h2>
+      <p><b>Eaglionteam</b> is a digital creative studio for brands that expect more. We blend thoughtful web design with the newest AI filmmaking tools to give businesses a presence that feels big, polished and memorable.</p>
+      <p>Our process is simple: understand your goal, shape the creative direction, then deliver work you are proud to show your customers.</p>
+      <div class="quote">Every project gets <b>one dedicated team</b> handling strategy, design and production, so your website and your videos look and sound like the same brand.</div>
+      <div class="gold-line"></div>
+      <div class="stats">
+        <div><b>2</b>Core services</div>
+        <div><b>5-day</b>Fastest delivery</div>
+        <div><b>4K</b>Video quality</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="toolkit">
+  <div class="wrap">
+    <h2 class="serif-title rv">Made with the world's leading AI &amp; web tools</h2>
+    <div class="tools rv">
+      <span class="tool"><i>R</i>Runway</span>
+      <span class="tool"><i>K</i>Kling AI</span>
+      <span class="tool"><i>H</i>Higgsfield</span>
+      <span class="tool"><i>V</i>Google Veo</span>
+      <span class="tool"><i>M</i>Midjourney</span>
+      <span class="tool"><i>P</i>Pika</span>
+      <span class="tool"><i>L</i>Leonardo</span>
+      <span class="tool"><i>E</i>ElevenLabs</span>
+      <span class="tool"><i>C</i>CapCut</span>
+      <span class="tool"><i>D</i>DaVinci Resolve</span>
+      <span class="tool"><i>F</i>Figma</span>
+      <span class="tool"><i>C</i>Cloudflare</span>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">How we work</span>
+      <h2 class="h2">A clear process. <em class="g">Real results.</em></h2>
+    </div>
+    <div class="steps">
+      <div class="step rv"><div class="n">01</div><h3>Discovery</h3><p>We learn your business, audience and goals.</p></div>
+      <div class="step rv"><div class="n">02</div><h3>Direction</h3><p>We plan the design, script or storyboard.</p></div>
+      <div class="step rv"><div class="n">03</div><h3>Production</h3><p>We build your site or produce your video.</p></div>
+      <div class="step rv"><div class="n">04</div><h3>Refinement</h3><p>You review and we polish the details.</p></div>
+      <div class="step rv"><div class="n">05</div><h3>Delivery</h3><p>Your project goes live, ready to use.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section light" id="pricing">
+  <div class="wrap" style="text-align:center">
+    <div class="head rv" style="margin-bottom:30px">
+      <span class="eyebrow">Starting prices</span>
+      <h2 class="h2">Choose your <em class="g">package</em></h2>
+      <p class="lead">Clear starting prices. Need something different? Tell us and we'll tailor it.</p>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab on" id="t-web" data-set="web">Website Design</button>
+      <button class="tab" id="t-video" data-set="video">AI Video</button>
+    </div>
+    <div class="prices" id="prices"></div>
+    <p class="small">Prices are starting estimates in USD. Final scope, timeline, hosting, domain, licensing and extra revisions are confirmed in your proposal.</p>
+  </div>
+</section>
+
+<section class="section light" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="eyebrow">Good to know</span>
+      <h2 class="h2">Frequently asked <em class="g">questions</em></h2>
+    </div>
+    <div class="faq rv">
+      <div class="qa"><button><b style="font-weight:400">What does Eaglionteam do?</b><span>+</span></button><div class="a"><div><p>We design and build websites, and we produce cinematic AI videos such as ads, brand films and music videos.</p></div></div></div>
+      <div class="qa"><button><b style="font-weight:400">Can I get a website and a video together?</b><span>+</span></button><div class="a"><div><p>Yes. We can plan both as one project, so your website and your videos share the same look and message.</p></div></div></div>
+      <div class="qa"><button><b style="font-weight:400">How long does a project take?</b><span>+</span></button><div class="a"><div><p>It depends on the size. Smaller websites can take around five working days, while larger builds and films take longer. We confirm the schedule before we start.</p></div></div></div>
+      <div class="qa"><button><b style="font-weight:400">Do you offer revisions?</b><span>+</span></button><div class="a"><div><p>Yes. Each package includes a set number of revision rounds. Extra changes can be quoted separately.</p></div></div></div>
+      <div class="qa"><button><b style="font-weight:400">How do I get started?</b><span>+</span></button><div class="a"><div><p>Send us your goal, the service you want, your budget and your deadline, by email or WhatsApp. We'll reply with next steps.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap rv">
+    <span class="eyebrow">Get in touch</span>
+    <h2 class="h2">Let's create <em class="g">together</em></h2>
+    <p class="lead">Available for websites, AI ads, brand films and creative direction. Tell us your goal, timeline and budget when you reach out.</p>
+    <div class="pills">
+      <a class="pill" href="mailto:eaglionteam@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
+      <a class="pill" href="https://wa.me/2347080501337" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12a8 8 0 0 1-11.8 7L4 20l1.1-4A8 8 0 1 1 20 12Z"/></svg>WhatsApp</a>
+      <button class="pill" data-contact><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg>Start a project</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><img class="f-logo" src="logo.svg" alt="" width="54" height="51">© <span id="yr"></span> <a href="#top">Eaglionteam</a> — Websites &amp; cinematic AI video. All rights reserved.</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video player">
+  <button class="x" id="lbx" aria-label="Close video">×</button>
+  <video id="lbv" controls playsinline></video>
+  <h3 id="lbt"></h3>
+  <button class="btn btn-gold" data-contact>I want one like this</button>
+</div>
+
+<div class="modal-bg" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <div class="modal-top">
+      <div><span class="eyebrow">Project inquiry</span><h2 id="mt">Tell us what you're <em class="g">creating</em></h2></div>
+      <button class="x" id="close" aria-label="Close">×</button>
+    </div>
+    <form id="form" class="form">
+      <div class="f"><label for="name">Your name</label><input id="name" name="name" required placeholder="Full name"></div>
+      <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@company.com"></div>
+      <div class="f"><label for="company">Company</label><input id="company" name="company" placeholder="Company name"></div>
+      <div class="f"><label for="service">Service</label><select id="service" name="service"><option>Website Design</option><option>AI Video Production</option><option>Both Services</option><option>Custom Project</option></select></div>
+      <div class="f full"><label for="budget">Estimated budget</label><select id="budget" name="budget"><option>Under $250</option><option>$250–$500</option><option>$500–$1,000</option><option>$1,000–$2,500</option><option>$2,500+</option><option>Not sure yet</option></select></div>
+      <div class="f full"><label for="brief">About your project</label><textarea id="brief" name="brief" required placeholder="Your goals, requirements, timeline..."></textarea></div>
+      <div class="f full"><button class="btn btn-gold" type="submit">Send inquiry by email</button><div class="hint">This opens your email app with your inquiry filled in. You can also write to eaglionteam@gmail.com or message us on WhatsApp.</div></div>
+    </form>
+  </div>
+</div>
+
+<script>
+const packs={
+web:[
+{name:"Starter Website",price:"$199",desc:"A polished online home for new and growing businesses.",items:["Up to 3 pages","Responsive design","Contact form","Basic SEO setup","2 revision rounds","About 5-day delivery"]},
+{name:"Business Pro",price:"$499",desc:"A stronger presence that brings in more enquiries.",items:["Up to 7 pages","Premium custom design","Lead capture forms","SEO and analytics","Blog or portfolio","3 revision rounds","About 10-day delivery"],pop:true},
+{name:"Elite Experience",price:"$999",desc:"A tailored experience for established brands.",items:["Up to 12 pages","Fully custom design","Advanced animations","Online store or CMS","Third-party integrations","Speed optimisation","5 revision rounds"]}
+],
+video:[
+{name:"AI Video Starter",price:"$99",desc:"A short, striking clip for social media and campaigns.",items:["1 AI video","Up to 15 seconds","Visual direction","Background music","Basic sound design","1080p delivery","2 revision rounds"]},
+{name:"Cinematic Pro",price:"$299",desc:"A fuller story for brand campaigns and ads.",items:["1 cinematic AI video","Up to 30 seconds","Custom script","Consistent characters","Voiceover and sound design","1080p or 4K","3 revision rounds"],pop:true},
+{name:"Elite Film",price:"$599",desc:"A premium production for ambitious brands.",items:["Up to 60 seconds","Script and storyboard","Multiple cinematic scenes","Character continuity","Premium voiceover and sound","Colour grading","4K delivery","5 revision rounds"]}
+]};
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+function setTab(t){
+  $('#t-web').classList.toggle('on',t==='web');$('#t-video').classList.toggle('on',t==='video');
+  $('#prices').innerHTML=packs[t].map(p=>`<article class="price ${p.pop?'pop':''}">${p.pop?'<span class="pl">POPULAR</span>':''}<h3>${p.name}</h3><div class="amt">${p.price} <small>starting at</small></div><p>${p.desc}</p><ul>${p.items.map(i=>`<li>${i}</li>`).join('')}</ul><button class="btn btn-ghost" data-pack="${p.name}">Choose package</button></article>`).join('');
+  $$('[data-pack]').forEach(b=>b.onclick=()=>{$('#service').value=t==='web'?'Website Design':'AI Video Production';$('#brief').value='I am interested in the '+b.dataset.pack+' package. ';openM()});
+}
+$$('[data-set]').forEach(b=>b.onclick=()=>setTab(b.dataset.set));
+$$('[data-tab]').forEach(a=>a.addEventListener('click',()=>setTab(a.dataset.tab)));
+function openM(){$('#modal').classList.add('show');document.body.style.overflow='hidden'}
+function closeM(){$('#modal').classList.remove('show');document.body.style.overflow=''}
+$$('[data-contact]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();openM()}));
+$('#close').onclick=closeM;
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeM()});
+$('#form').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);
+  const s=encodeURIComponent('Eaglionteam project inquiry — '+d.get('service'));
+  const b=encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nCompany: '+d.get('company')+'\nService: '+d.get('service')+'\nBudget: '+d.get('budget')+'\n\nProject:\n'+d.get('brief'));
+  location.href='mailto:eaglionteam@gmail.com?subject='+s+'&body='+b;});
+$$('.qa button').forEach(b=>b.onclick=()=>b.parentElement.classList.toggle('open'));
+$('#menu').onclick=()=>$('#links').classList.toggle('open');
+$$('#links a').forEach(a=>a.onclick=()=>$('#links').classList.remove('open'));
+const nav=$('#nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.12});
+$$('.rv').forEach(el=>io.observe(el));
+$('#yr').textContent=new Date().getFullYear();
+setTab('web');
+const hv=$('#heroVid');if(hv){hv.muted=true;const pl=hv.play();if(pl&&pl.catch)pl.catch(()=>{});}
+
+/* portfolio videos */
+const fine=matchMedia('(hover:hover)').matches;
+function loadV(v){if(!v.src&&v.dataset.src){v.src=v.dataset.src}}
+$$('[data-video]').forEach(c=>{
+  const v=c.querySelector('video');
+  if(fine&&v&&!v.hasAttribute('data-autoplay')){
+    c.addEventListener('mouseenter',()=>{loadV(v);v.play().then(()=>c.classList.add('playing')).catch(()=>{})});
+    c.addEventListener('mouseleave',()=>{v.pause();c.classList.remove('playing')});
+  }
+  c.addEventListener('click',e=>{e.preventDefault();openLB(c.dataset.video,c.dataset.title)});
+});
+const fv=document.querySelector('[data-autoplay]');
+if(fv){new IntersectionObserver(es=>es.forEach(x=>{const c=fv.parentElement;if(x.isIntersecting){loadV(fv);fv.play().then(()=>c.classList.add('playing')).catch(()=>{})}else{fv.pause()}}),{threshold:.35}).observe(fv)}
+function openLB(src,t){const v=$('#lbv');v.src=src;$('#lbt').textContent=t||'';$('#lb').classList.add('show');document.body.style.overflow='hidden';v.muted=false;v.play().catch(()=>{});if(hv)hv.pause()}
+function closeLB(){const v=$('#lbv');v.pause();v.removeAttribute('src');v.load();$('#lb').classList.remove('show');if(!$('#modal').classList.contains('show'))document.body.style.overflow='';if(hv)hv.play().catch(()=>{})}
+$('#lbx').onclick=closeLB;
+$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLB()});
+$('#lb [data-contact]').addEventListener('click',()=>{closeLB();document.body.style.overflow='hidden'});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#lb').classList.contains('show'))closeLB()});
+</script>
+</body>
+</html>

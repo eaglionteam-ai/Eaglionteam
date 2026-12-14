@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio — Eaglionteam</title>
+<meta name="claude:search" content="Portfolio page for Eaglionteam, a studio that makes AI videos, animations, ads, music videos and websites. Visitors filter the work by category and watch each video with sound. Dark cinematic look with gold accents, like a filmmaker's reel.">
+<meta name="description" content="Watch Eaglionteam's work: animation and explainers, ads and commercials, music and video art, films and storytelling, and editing for social media.">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+.p-hero{padding:150px 0 50px;text-align:center}
+.p-hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(3rem,8vw,6rem);line-height:1;letter-spacing:-.03em;margin:18px 0 16px}
+.filters{position:sticky;top:72px;z-index:20;background:rgba(11,11,11,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.filters .wrap{display:flex;gap:8px;overflow-x:auto;padding:14px 0;scrollbar-width:none}
+.filters .wrap::-webkit-scrollbar{display:none}
+.fb{flex:none;border:1px solid var(--line);background:var(--ink2);color:#cfccc5;padding:10px 18px;border-radius:999px;font-size:.8rem;font-weight:600;cursor:pointer;transition:all .25s;min-height:44px}
+.fb:hover{border-color:rgba(200,150,78,.5);color:var(--gold2)}
+.fb.on{background:var(--gold);border-color:var(--gold);color:#140f08}
+.fb small{opacity:.65;margin-left:6px;font-weight:500}
+.group{padding:70px 0 20px}
+.group[hidden]{display:none}
+.g-head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:34px}
+.g-head h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,4.5vw,3.4rem);line-height:1.05;margin:12px 0 0}
+.g-head p{color:var(--muted);margin:0 0 12px;font-size:.95rem}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:.72rem;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:#bdbab3;background:var(--ink2)}
+.soon{border:1px dashed rgba(200,150,78,.35);border-radius:14px;display:grid;place-items:center;text-align:center;padding:30px;min-height:100%;aspect-ratio:16/10;color:var(--muted);font-size:.85rem}
+.soon b{display:block;font-family:var(--serif);font-weight:400;color:var(--gold2);font-size:1.4rem;margin-bottom:6px}
+.count{color:var(--muted);font-size:.8rem;margin:0 0 4px}
+.p-cta{text-align:center;padding:100px 0 110px;border-top:1px solid var(--line);margin-top:60px}
+@media(max-width:720px){.p-hero{padding:120px 0 34px}.filters{top:72px}.g-head{grid-template-columns:1fr;gap:16px}}
+</style>
+</head>
+<body>
+
+<header class="nav solid" id="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="logo.svg" alt="Eaglionteam logo" width="36" height="34">Eaglionteam</a>
+    <nav class="links" id="links">
+      <a href="index.html#work">Work</a><a href="portfolio.html" style="color:var(--gold)">Portfolio</a><a href="index.html#services">Services</a><a href="index.html#pricing">Pricing</a><a href="index.html#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Open menu">Menu</button>
+  </div>
+</header>
+
+<main>
+<section class="p-hero">
+  <div class="wrap">
+    <span class="eyebrow">Portfolio</span>
+    <h1>Every story, <em class="g">every style</em></h1>
+    <p class="lead">Animation, ads, music videos, films and edits. Pick a category, hover to preview, click to watch with sound.</p>
+  </div>
+</section>
+
+<div class="filters">
+  <div class="wrap" id="filters" role="tablist" aria-label="Video categories"></div>
+</div>
+
+<div class="wrap" id="groups"></div>
+
+<section class="p-cta">
+  <div class="wrap">
+    <span class="eyebrow">Your project</span>
+    <h2 class="h2">Don't see your style? <em class="g">Ask us.</em></h2>
+    <p class="lead">We make every kind of video on this page and more. Tell us your idea, budget and deadline.</p>
+    <div class="pills">
+      <button class="pill" data-contact>Start a project</button>
+      <a class="pill" href="https://wa.me/2347080501337" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="pill" href="mailto:eaglionteam@gmail.com">eaglionteam@gmail.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><img class="f-logo" src="logo.svg" alt="" width="54" height="51">© <span id="yr"></span> <a href="index.html">Eaglionteam</a> — Websites &amp; cinematic AI video. All rights reserved.</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Video player">
+  <button class="x" id="lbx" aria-label="Close video">×</button>
+  <video id="lbv" controls playsinline></video>
+  <h3 id="lbt"></h3>
+  <button class="btn btn-gold" id="lbc">I want one like this</button>
+</div>
+
+<div class="modal-bg" id="modal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+    <div class="modal-top">
+      <div><span class="eyebrow">Project inquiry</span><h2 id="mt">Tell us what you're <em class="g">creating</em></h2></div>
+      <button class="x" id="close" aria-label="Close">×</button>
+    </div>
+    <form id="form" class="form">
+      <div class="f"><label for="name">Your name</label><input id="name" name="name" required placeholder="Full name"></div>
+      <div class="f"><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@company.com"></div>
+      <div class="f full"><label for="service">Type of video</label><select id="service" name="service"></select></div>
+      <div class="f full"><label for="budget">Estimated budget</label><select id="budget" name="budget"><option>Under $250</option><option>$250–$500</option><option>$500–$1,000</option><option>$1,000–$2,500</option><option>$2,500+</option><option>Not sure yet</option></select></div>
+      <div class="f full"><label for="brief">About your project</label><textarea id="brief" name="brief" required placeholder="Your idea, length, deadline..."></textarea></div>
+      <div class="f full"><button class="btn btn-gold" type="submit">Send inquiry by email</button><div class="hint">This opens your email app with your inquiry filled in. You can also write to eaglionteam@gmail.com or message us on WhatsApp.</div></div>
+    </form>
+  </div>
+</div>
+
+<script>
+{
+/* ---- Categories. To add a new video, add one line to VIDEOS below. ---- */
+const GROUPS=[
+ {id:'animation',name:'Animation & Explainers',intro:'Clear, memorable animation that explains your product, teaches, or entertains.',
+  subs:['2D explainers','3D explainers','Isometric explainers','Whiteboard animation','Character animation','Kids animation','Logo animation','Text animation','Intro & outro','Lottie & web animation','Rigging']},
+ {id:'ads',name:'Ads & Commercials',intro:'Videos that sell: product ads, UGC, spokespersons and promos for every kind of business.',
+  subs:['Video ads','E-commerce product videos','3D product animation','AI UGC','Human UGC','Spokesperson videos','Real estate promos','App & website previews','Corporate videos','Crowdfunding videos']},
+ {id:'music',name:'Music & Video Art',intro:'Visuals made to be felt: music videos, AI art films and animated imagery.',
+  subs:['Music videos','Lyric videos','Music visualization','Anime music videos','Spotify Canvas','AI video art','Experimental video art','Image animation','NFT animation']},
+ {id:'films',name:'Films & Storytelling',intro:'Short films, trailers and brand films with characters, mood and story.',
+  subs:['AI short films','Brand films','Book trailers','Game trailers','Meditation videos','Filmed production','Drone videography']},
+ {id:'editing',name:'Editing & Social Media',intro:'Polished edits and content made for TikTok, Reels, YouTube and your website.',
+  subs:['Video editing','Social media videos','Subtitles & captions','Color grading','Visual effects','Slideshow videos','Video repurposing','Article to video','eLearning videos','Animated GIFs']}
+];
+const VIDEOS=[
+ {g:'music',  v:'v/neon-rewind',     t:'Neon Rewind',        s:'Animated music video'},
+ {g:'music',  v:'v/gold-dunes',      t:'Gold Dunes',         s:'AI fashion art film'},
+ {g:'music',  v:'v/shooting-star',   t:'Shooting Star',      s:'Anime music video'},
+ {g:'films',  v:'v/vault-job',       t:'The Vault Job',      s:'AI short film'},
+ {g:'films',  v:'v/mastermind',      t:'The Mastermind',     s:'AI short film'},
+ {g:'films',  v:'hero',              t:'Spotlight',          s:'Brand film'},
+ {g:'ads',    v:'v/villa-aurora',    t:'Villa Aurora',       s:'Real estate promo · voiceover & captions'},
+ {g:'ads',    v:'v/pulse-earbuds',   t:'Pulse Earbuds',      s:'3D product animation'},
+ {g:'ads',    v:'v/ai-spokesperson', t:'AI Spokesperson',    s:'AI UGC ad'},
+ {g:'ads',    v:'v/timepiece',       t:'Timepiece',          s:'E-commerce product video'},
+ {g:'ads',    v:'v/memory-foam',     t:'Memory Foam Pillow', s:'Product demo'},
+ {g:'ads',    v:'v/golden-dessert',  t:'Golden Dessert',     s:'Restaurant commercial'},
+ {g:'ads',    v:'v/unbroken',        t:'Unbroken',           s:'Fitness brand ad'},
+ {g:'ads',    v:'v/saas-demo',       t:'SaaS Product Demo',  s:'App & website preview'},
+ {g:'animation',v:'v/sunny-robot',   t:'Sunny the Robot',    s:'3D character animation'},
+ {g:'animation',v:'v/order-to-door', t:'Order to Door',      s:'Isometric explainer'},
+ {g:'animation',v:'v/eagle-crest',   t:'Eagle Crest',        s:'Logo animation'},
+ {g:'animation',v:'v/story-garden',  t:'Story Garden',       s:'3D kids animation'},
+ {g:'animation',v:'v/work-smarter',  t:'Work Smarter',       s:'Whiteboard explainer'},
+ {g:'animation',v:'v/app-mascot',    t:'App Mascot',         s:'Character & app animation'},
+ {g:'editing',v:'v/daily-grind',     t:'Daily Grind',        s:'Vertical social media reel'},
+ {g:'editing',v:'v/moments',         t:'Moments',            s:'Photo slideshow video'}
+];
+
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const card=x=>`<a class="card" href="${x.v}.mp4" data-video="${x.v}.mp4" data-title="${esc(x.t)}" data-group="${x.g}">
+  <div class="media"><img src="${x.v}.jpg" alt="${esc(x.t)}, still frame" loading="lazy"><video muted loop playsinline preload="none" data-src="${x.v}.mp4"></video><span class="play sm"><span class="tri"></span></span></div>
+  <h3>${esc(x.t)}</h3><div class="tags"><span class="tag">${esc(GROUPS.find(g=>g.id===x.g).name.split(' ')[0])}</span>${esc(x.s)}</div></a>`;
+
+$('#groups').innerHTML=GROUPS.map(g=>{
+  const items=VIDEOS.filter(x=>x.g===g.id);
+  const fill=(3-items.length%3)%3;
+  return `<section class="group" id="${g.id}" data-g="${g.id}">
+    <div class="g-head"><div><p class="count">${items.length} video${items.length===1?'':'s'}</p><h2>${esc(g.name)}</h2></div>
+      <div><p>${esc(g.intro)}</p><div class="chips">${g.subs.map(s=>`<span>${esc(s)}</span>`).join('')}</div></div></div>
+    <div class="grid3">${items.map(card).join('')}${Array.from({length:fill},()=>`<div class="soon"><div><b>More coming soon</b>Want this style? Ask us.</div></div>`).join('')}</div>
+  </section>`}).join('');
+
+$('#filters').innerHTML=`<button class="fb on" data-f="all">All work<small>${VIDEOS.length}</small></button>`+
+  GROUPS.map(g=>`<button class="fb" data-f="${g.id}">${esc(g.name)}<small>${VIDEOS.filter(x=>x.g===g.id).length}</small></button>`).join('');
+$('#service').innerHTML=GROUPS.map(g=>`<option>${esc(g.name)}</option>`).join('')+'<option>Website Design</option><option>Not sure yet</option>';
+
+function show(f){
+  if(f!=='all'&&!GROUPS.some(g=>g.id===f))f='all';
+  $$('.fb').forEach(b=>b.classList.toggle('on',b.dataset.f===f));
+  $$('.group').forEach(s=>s.hidden=!(f==='all'||s.dataset.g===f));
+}
+$$('.fb').forEach(b=>b.addEventListener('click',()=>{const f=b.dataset.f;history.replaceState(null,'',f==='all'?'portfolio.html':'#'+f);show(f);scrollTo({top:$('.filters').offsetTop-72,behavior:'smooth'})}));
+show((location.hash||'').slice(1)||'all');
+addEventListener('hashchange',()=>show(location.hash.slice(1)||'all'));
+
+/* hover previews + player */
+const fine=matchMedia('(hover:hover)').matches;
+const loadV=v=>{if(!v.src&&v.dataset.src)v.src=v.dataset.src};
+let lastGroup='';
+$$('[data-video]').forEach(c=>{
+  const v=c.querySelector('video');
+  if(fine&&v){c.addEventListener('mouseenter',()=>{loadV(v);v.play().then(()=>c.classList.add('playing')).catch(()=>{})});
+    c.addEventListener('mouseleave',()=>{v.pause();c.classList.remove('playing')})}
+  c.addEventListener('click',e=>{e.preventDefault();lastGroup=c.dataset.group;openLB(c.dataset.video,c.dataset.title)});
+});
+function openLB(src,t){const v=$('#lbv');v.src=src;$('#lbt').textContent=t||'';$('#lb').classList.add('show');document.body.style.overflow='hidden';v.play().catch(()=>{})}
+function closeLB(){const v=$('#lbv');v.pause();v.removeAttribute('src');v.load();$('#lb').classList.remove('show');if(!$('#modal').classList.contains('show'))document.body.style.overflow=''}
+$('#lbx').onclick=closeLB;
+$('#lb').addEventListener('click',e=>{if(e.target.id==='lb')closeLB()});
+$('#lbc').onclick=()=>{const t=$('#lbt').textContent;closeLB();const g=GROUPS.find(x=>x.id===lastGroup);if(g)$('#service').value=g.name;$('#brief').value='I would like a video like "'+t+'". ';openM()};
+
+/* contact form */
+function openM(){$('#modal').classList.add('show');document.body.style.overflow='hidden'}
+function closeM(){$('#modal').classList.remove('show');document.body.style.overflow=''}
+$$('[data-contact]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();openM()}));
+$('#close').onclick=closeM;
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeM()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#lb').classList.contains('show'))closeLB();else closeM()}});
+$('#form').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.target);
+  const s=encodeURIComponent('Eaglionteam video inquiry — '+d.get('service'));
+  const b=encodeURIComponent('Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nType of video: '+d.get('service')+'\nBudget: '+d.get('budget')+'\n\nProject:\n'+d.get('brief'));
+  location.href='mailto:eaglionteam@gmail.com?subject='+s+'&body='+b});
+
+$('#menu').onclick=()=>$('#links').classList.toggle('open');
+$('#yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
