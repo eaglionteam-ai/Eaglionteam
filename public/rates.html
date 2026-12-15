@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rate Card — Eaglionteam</title>
-<meta name="claude:search" content="Eaglionteam's rate card page listing starting prices in USD for AI video packages and website packages, with a downloadable PDF and contact buttons.">
-<meta name="description" content="Eaglionteam rate card: starting prices for AI videos and website design, plus custom projects.">
+<meta name="claude:search" content="Eaglionteam's rate card page listing prices in USD for single AI videos, video bundles and monthly social media growth plans, with a downloadable PDF and contact buttons.">
+<meta name="description" content="Eaglionteam rate card: prices for single AI videos, video bundles and monthly social media growth plans.">
 <meta name="theme-color" content="#0b0b0b">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,6 +40,12 @@
 .notes div{border-top:1px solid var(--gold);padding-top:14px;font-size:.85rem;color:var(--muted)}
 .notes b{display:block;color:var(--text);margin-bottom:4px}
 .rc-cta{text-align:center;padding:70px 0 110px}
+.extras{display:grid;grid-template-columns:auto repeat(3,1fr);gap:14px;align-items:center;margin-top:40px;padding:22px 26px;border-radius:18px;background:var(--ink2);border:1px solid var(--line)}
+.extras h3{font-family:var(--serif);font-weight:400;font-size:1.8rem;margin:0 18px 0 0;color:var(--gold)}
+.extras div{display:flex;justify-content:space-between;gap:12px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);font-size:.86rem}
+.extras b{color:var(--gold2)}
+@media(max-width:860px){.extras{grid-template-columns:1fr}}
+@media print{.extras{grid-template-columns:auto repeat(3,1fr)!important;margin-top:10px;padding:8px 12px;background:#f7f5f0;border-color:#e3ddd0;break-inside:avoid}.extras h3{font-size:16px;color:#9a6a2b}.extras div{font-size:9.5px;padding:5px 10px;border-color:#ddd}.extras b{color:#9a6a2b}}
 .print-only{display:none}
 @media(max-width:860px){.rc-grid,.notes{grid-template-columns:1fr}.custom{grid-template-columns:1fr}}
 @media print{
@@ -87,7 +93,7 @@
     <div class="ph print-only"><div style="display:flex;align-items:center"><img src="logo.svg" alt=""><b>Eaglionteam</b></div><span>eaglionteam.com · eaglionteam@gmail.com<br>WhatsApp +234 708 050 1337</span></div>
     <span class="eyebrow no-print">Rate card</span>
     <h1>Clear rates, <em class="g">no surprises</em></h1>
-    <p class="lead">Starting prices in USD for our websites and AI videos. Tell us what you need and we'll confirm a final quote.</p>
+    <p class="lead">Prices in USD for single videos, video bundles and monthly social media growth.</p>
     <div class="acts">
       <a class="btn btn-gold" href="Eaglionteam-Rate-Card.pdf" download>Download rate card (PDF)</a>
       <a class="btn btn-ghost" href="showreel.html">Watch our showreel</a>
@@ -96,17 +102,25 @@
 </section>
 <section class="rc-sec">
   <div class="wrap">
-    <div class="rc-h"><h2>AI <em class="g">Video</em></h2><span>Ads · music videos · short films · animation</span></div>
-    <div class="rc-grid"><article class="rc"><h3>AI Video Starter</h3><div class="amt">$99<small> starting at</small></div><p>A short, striking clip for social media and campaigns.</p><ul><li>1 AI video</li><li>Up to 15 seconds</li><li>Visual direction</li><li>Background music</li><li>Basic sound design</li><li>1080p delivery</li><li>2 revision rounds</li></ul></article><article class="rc pop"><span class="pl">MOST POPULAR</span><h3>Cinematic Pro</h3><div class="amt">$299<small> starting at</small></div><p>A fuller story for brand campaigns and ads.</p><ul><li>1 cinematic AI video</li><li>Up to 30 seconds</li><li>Custom script</li><li>Consistent characters</li><li>Voiceover and sound design</li><li>1080p or 4K</li><li>3 revision rounds</li></ul></article><article class="rc"><h3>Elite Film</h3><div class="amt">$599<small> starting at</small></div><p>A premium production for ambitious brands.</p><ul><li>Up to 60 seconds</li><li>Script and storyboard</li><li>Multiple cinematic scenes</li><li>Character continuity</li><li>Premium voiceover and sound</li><li>Colour grading</li><li>4K delivery</li><li>5 revision rounds</li></ul></article></div>
-    <div class="rc-h"><h2>Website <em class="g">Design</em></h2><span>Business sites · portfolios · online stores</span></div>
-    <div class="rc-grid"><article class="rc"><h3>Starter Website</h3><div class="amt">$199<small> starting at</small></div><p>A polished online home for new and growing businesses.</p><ul><li>Up to 3 pages</li><li>Responsive design</li><li>Contact form</li><li>Basic SEO setup</li><li>2 revision rounds</li><li>About 5-day delivery</li></ul></article><article class="rc pop"><span class="pl">MOST POPULAR</span><h3>Business Pro</h3><div class="amt">$499<small> starting at</small></div><p>A stronger presence that brings in more enquiries.</p><ul><li>Up to 7 pages</li><li>Premium custom design</li><li>Lead capture forms</li><li>SEO and analytics</li><li>Blog or portfolio</li><li>3 revision rounds</li><li>About 10-day delivery</li></ul></article><article class="rc"><h3>Elite Experience</h3><div class="amt">$999<small> starting at</small></div><p>A tailored experience for established brands.</p><ul><li>Up to 12 pages</li><li>Fully custom design</li><li>Advanced animations</li><li>Online store or CMS</li><li>Third-party integrations</li><li>Speed optimisation</li><li>5 revision rounds</li></ul></article></div>
+    <div class="rc-h"><h2>Single <em class="g">AI video</em></h2><span>One video, priced by length</span></div>
+    <div class="rc-grid"><article class="rc"><h3>Short Clip</h3><div class="amt">$99<small> per video</small></div><p>A striking clip for social media, reels and campaigns.</p><ul><li>Up to 15 seconds</li><li>Visual direction</li><li>Background music</li><li>1080p delivery</li><li>2 revision rounds</li></ul></article><article class="rc pop"><span class="pl">MOST POPULAR</span><h3>Ad or Promo</h3><div class="amt">$299<small> per video</small></div><p>A complete ad or brand promo that tells a story.</p><ul><li>Up to 30 seconds</li><li>Custom script</li><li>Consistent characters</li><li>Voiceover and sound design</li><li>1080p or 4K</li><li>3 revision rounds</li></ul></article><article class="rc"><h3>Cinematic Film</h3><div class="amt">$599<small> per video</small></div><p>A premium production for ambitious brands.</p><ul><li>Up to 60 seconds</li><li>Script and storyboard</li><li>Multiple cinematic scenes</li><li>Premium voiceover and sound</li><li>Colour grading, 4K</li><li>5 revision rounds</li></ul></article></div>
+    <div class="rc-h"><h2>Video <em class="g">bundles</em></h2><span>More videos, lower price per video</span></div>
+    <div class="rc-grid"><article class="rc"><h3>5 Videos</h3><div class="amt">$399<small> save 20%</small></div><p>Steady content for a launch or a month of posts.</p><ul><li>5 AI videos, up to 15s each</li><li>Same look across all videos</li><li>Captions on request</li><li>1080p delivery</li><li>1 revision round per video</li></ul></article><article class="rc pop"><span class="pl">BEST VALUE</span><h3>10 Videos</h3><div class="amt">$699<small> save 30%</small></div><p>Our best value for brands that post often.</p><ul><li>10 AI videos, up to 15s each</li><li>Consistent brand style</li><li>Vertical and square formats</li><li>Captions on request</li><li>1 revision round per video</li></ul></article><article class="rc"><h3>20 Videos</h3><div class="amt">$1,199<small> save 40%</small></div><p>Content for a full quarter, made in one go.</p><ul><li>20 AI videos, up to 15s each</li><li>Consistent brand style</li><li>All social formats</li><li>Captions on request</li><li>1 revision round per video</li></ul></article></div>
+    <div class="rc-h"><h2>Social media <em class="g">growth</em></h2><span>Monthly · Instagram · TikTok · Facebook · YouTube</span></div>
+    <div class="rc-grid"><article class="rc"><h3>Starter</h3><div class="amt">$349<small> per month</small></div><p>Get consistent and start growing.</p><ul><li>8 videos per month</li><li>Captions and hashtags</li><li>Posting on 2 platforms</li><li>Content planned with you</li></ul></article><article class="rc pop"><span class="pl">MOST POPULAR</span><h3>Growth</h3><div class="amt">$649<small> per month</small></div><p>Grow faster with more content and a plan.</p><ul><li>15 videos per month</li><li>Posting on 3 platforms</li><li>Monthly content calendar</li><li>Captions and hashtags</li><li>Monthly performance report</li></ul></article><article class="rc"><h3>Pro</h3><div class="amt">$1,199<small> per month</small></div><p>Full management for serious growth.</p><ul><li>30 videos per month</li><li>Posting on 4 platforms</li><li>Ad creatives</li><li>Comment and DM replies</li><li>Monthly strategy call</li><li>Monthly performance report</li></ul></article></div>
+    <div class="extras">
+      <h3>Extras</h3>
+      <div><span>Rush delivery (48 hours)</span><b>+50%</b></div>
+      <div><span>Extra revision round</span><b>$20</b></div>
+      <div><span>4K upgrade</span><b>$30</b></div>
+    </div>
     <div class="custom">
-      <div><h3>Custom <em class="g">projects</em></h3><p>Need something bigger, longer or different? We quote these per project after a short brief.</p></div>
-      <div class="chips"><span>Music videos</span><span>3D product animation</span><span>Explainer videos</span><span>AI spokesperson &amp; UGC</span><span>Real estate promos</span><span>Logo animation</span><span>Short films &amp; trailers</span><span>VTuber avatars</span><span>Video editing</span><span>Website + video bundles</span><span>Monthly content packages</span></div>
+      <div><h3>Custom <em class="g">projects</em></h3><p>Need something longer or different? We quote these per project after a short brief.</p></div>
+      <div class="chips"><span>Music videos</span><span>3D product animation</span><span>Explainer videos</span><span>AI spokesperson &amp; UGC</span><span>Real estate promos</span><span>Logo animation</span><span>Short films &amp; trailers</span><span>VTuber avatars</span><span>Video editing</span></div>
     </div>
     <div class="notes">
-      <div><b>Starting prices</b>Prices are in USD. Final scope and price are confirmed in your proposal before work starts.</div>
-      <div><b>Revisions included</b>Each package comes with revision rounds. Extra changes are quoted separately.</div>
+      <div><b>Prices in USD</b>Final scope and price are confirmed with you before work starts.</div>
+      <div><b>Monthly plans</b>Social media plans are billed monthly. Change or cancel before your next month.</div>
       <div><b>How to start</b>Send your goal, budget and deadline on WhatsApp +234 708 050 1337 or eaglionteam@gmail.com.</div>
     </div>
   </div>
