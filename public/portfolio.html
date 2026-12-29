@@ -112,8 +112,10 @@
 {
 /* ---- Categories. To add a new video, add one line to VIDEOS below. ---- */
 const GROUPS=[
- {id:'client',name:'Real Client Projects',intro:'Real work we have made for clients and creators: drama series, property tours, brand ads, event teasers, music promos and social edits.',
-  subs:['Drama series','Short films','Trailers','Real estate tours','Brand ads','Event teasers','Music promos','Social media edits']},
+ {id:'client',name:'Real Client Projects',intro:'Real work we have made for clients and creators: drama series, brand ads, event teasers, music promos and social edits.',
+  subs:['Drama series','Short films','Trailers','Brand ads','Event teasers','Music promos','Social media edits']},
+ {id:'realestate',name:'Real Estate',intro:'Property tours, listing promos and real estate reels that help agents and developers sell faster.',
+  subs:['Interior tours','Exterior showcases','Listing promos','Vertical reels','Voiceover & captions']},
  {id:'films',name:'Films & Storytelling',intro:'Short films, trailers and brand films with characters, mood and story.',
   subs:['AI short films','Brand films','Book trailers','Game trailers','Meditation videos','Filmed production','Drone videography']},
  {id:'ads',name:'Ads & Commercials',intro:'Videos that sell: product ads, UGC, spokespersons and promos for every kind of business.',
@@ -131,11 +133,18 @@ const VIDEOS=[
  {g:'client',k:'Series', v:'v/danesa-ep2',      t:'Danesa — Episode 2',     s:'Family drama series episode'},
  {g:'client',k:'Short film',v:'v/foster-mom',   t:'Foster Mom',             s:'Drama short film'},
  {g:'client',k:'Trailer',v:'v/herne-hill',      t:'Live from Herne Hill',   s:'Game show trailer'},
- {g:'client',k:'Real estate',v:'v/real-estate-reel',t:'Real Estate Reel',     s:'Property tour highlights · vertical'},
- {g:'client',k:'Real estate',v:'v/luxury-apartment',t:'Luxury Apartment Tour', s:'Interior property tour'},
- {g:'client',k:'Real estate',v:'v/modern-home',     t:'Modern Home Tour',      s:'Interior property tour'},
- {g:'client',k:'Real estate',v:'v/grand-villa',     t:'Grand Villa',           s:'Hall & staircase tour'},
- {g:'client',k:'Real estate',v:'v/villa-exterior',  t:'Villa Exterior',        s:'Exterior property showcase'},
+ {g:'realestate',k:'Reel',v:'v/real-estate-reel',t:'Real Estate Reel',     s:'Property tour highlights · vertical'},
+ {g:'realestate',k:'Property tour',v:'v/luxury-apartment',t:'Luxury Apartment Tour', s:'Interior property tour'},
+ {g:'realestate',k:'Property tour',v:'v/penthouse-tour',  t:'Penthouse Tour',        s:'Living, kitchen & bathroom'},
+ {g:'realestate',k:'Property tour',v:'v/kitchen-showcase',t:'Kitchen Showcase',      s:'Modern kitchen tour'},
+ {g:'realestate',k:'Property tour',v:'v/marble-home',     t:'Marble Home',           s:'Marble interiors tour'},
+ {g:'realestate',k:'Property tour',v:'v/wardrobe-suite',  t:'Wardrobe Suite',        s:'Bedroom & walk-in wardrobe'},
+ {g:'realestate',k:'Property tour',v:'v/bedroom-study',   t:'Bedroom & Study',       s:'Kids room interior tour'},
+ {g:'realestate',k:'Property tour',v:'v/dining-living',   t:'Dining & Living',       s:'Open-plan interior tour'},
+ {g:'realestate',k:'Property tour',v:'v/entrance-stairs', t:'Entrance & Staircase',  s:'Entrance hall tour'},
+ {g:'realestate',k:'Property tour',v:'v/modern-home',     t:'Modern Home Tour',      s:'Interior property tour'},
+ {g:'realestate',k:'Property tour',v:'v/grand-villa',     t:'Grand Villa',           s:'Hall & staircase tour'},
+ {g:'realestate',k:'Property tour',v:'v/villa-exterior',  t:'Villa Exterior',        s:'Exterior property showcase'},
  {g:'client',k:'Brand ad',v:'v/ispare',         t:'iSpare',                 s:'Animated brand ad'},
  {g:'client',k:'Brand ad',v:'v/ev-power',       t:'EV Power',               s:'EV charging brand ad'},
  {g:'client',k:'Event',  v:'v/negroni',         t:'Negroni Secret Bar',     s:'Event teaser · vertical'},
@@ -149,7 +158,7 @@ const VIDEOS=[
  {g:'films',  v:'v/vault-job',       t:'The Vault Job',      s:'AI short film'},
  {g:'films',  v:'v/mastermind',      t:'The Mastermind',     s:'AI short film'},
  {g:'films',  v:'hero',              t:'Spotlight',          s:'Brand film'},
- {g:'ads',    v:'v/villa-aurora',    t:'Villa Aurora',       s:'Real estate promo · voiceover & captions'},
+ {g:'realestate',k:'Promo',    v:'v/villa-aurora',    t:'Villa Aurora',       s:'Real estate promo · voiceover & captions'},
  {g:'ads',    v:'v/pulse-earbuds',   t:'Pulse Earbuds',      s:'3D product animation'},
  {g:'ads',    v:'v/ai-spokesperson', t:'AI Spokesperson',    s:'AI UGC ad'},
  {g:'ads',    v:'v/timepiece',       t:'Timepiece',          s:'E-commerce product video'},
@@ -177,7 +186,7 @@ const card=x=>`<a class="card" href="${x.v}.mp4" data-video="${x.v}.mp4" data-ti
 $('#groups').innerHTML=GROUPS.map((g,gi)=>{
   const items=VIDEOS.filter(x=>x.g===g.id);
   const fill=(3-items.length%3)%3;
-  return `${gi===1?'<div class="divider" data-g="samples"><span class="eyebrow">Studio samples</span><h2>More styles we can make <em class="g">for you</em></h2><p>Concept pieces made in-house to show each style. Pick one and we\'ll make it for your brand.</p></div>':''}<section class="group" id="${g.id}" data-g="${g.id}">
+  return `${g.id==='films'?'<div class="divider" data-g="samples"><span class="eyebrow">Studio samples</span><h2>More styles we can make <em class="g">for you</em></h2><p>Concept pieces made in-house to show each style. Pick one and we\'ll make it for your brand.</p></div>':''}<section class="group" id="${g.id}" data-g="${g.id}">
     <div class="g-head"><div><p class="count">${items.length} video${items.length===1?'':'s'}</p><h2>${esc(g.name)}</h2></div>
       <div><p>${esc(g.intro)}</p><div class="chips">${g.subs.map(s=>`<span>${esc(s)}</span>`).join('')}</div></div></div>
     <div class="grid3">${items.map(card).join('')}${Array.from({length:fill},()=>`<div class="soon"><div><b>More coming soon</b>Want this style? Ask us.</div></div>`).join('')}</div>
