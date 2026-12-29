@@ -112,7 +112,7 @@
 {
 /* ---- Categories. To add a new video, add one line to VIDEOS below. ---- */
 const GROUPS=[
- {id:'client',name:'Most Popular',intro:'Our most-requested work for real clients: drama series, brand ads, event teasers, music promos and social media edits.',
+ {id:'client',name:'Most Popular',intro:'Our most-requested work for real clients: drama series, property tours, brand ads, event teasers, music promos and social media edits.',
   subs:['Drama series','Short films','Trailers','Brand ads','Event teasers','Music promos','Social media edits']},
  {id:'realestate',name:'Real Estate',intro:'Property tours, listing promos and real estate reels that help agents and developers sell faster.',
   subs:['Interior tours','Exterior showcases','Listing promos','Vertical reels','Voiceover & captions']},
@@ -145,6 +145,9 @@ const VIDEOS=[
  {g:'realestate',k:'Property tour',v:'v/modern-home',     t:'Modern Home Tour',      s:'Interior property tour'},
  {g:'realestate',k:'Property tour',v:'v/grand-villa',     t:'Grand Villa',           s:'Hall & staircase tour'},
  {g:'realestate',k:'Property tour',v:'v/villa-exterior',  t:'Villa Exterior',        s:'Exterior property showcase'},
+ {g:'client',k:'Real estate',v:'v/luxury-apartment',t:'Luxury Apartment Tour', s:'Interior property tour'},
+ {g:'client',k:'Real estate',v:'v/penthouse-tour',  t:'Penthouse Tour',        s:'Living, kitchen & bathroom'},
+ {g:'client',k:'Real estate',v:'v/real-estate-reel',t:'Real Estate Reel',      s:'Property tour highlights · vertical'},
  {g:'client',k:'Brand ad',v:'v/ispare',         t:'iSpare',                 s:'Animated brand ad'},
  {g:'client',k:'Brand ad',v:'v/ev-power',       t:'EV Power',               s:'EV charging brand ad'},
  {g:'client',k:'Event',  v:'v/negroni',         t:'Negroni Secret Bar',     s:'Event teaser · vertical'},
@@ -192,7 +195,7 @@ $('#groups').innerHTML=GROUPS.map((g,gi)=>{
     <div class="grid3">${items.map(card).join('')}${Array.from({length:fill},()=>`<div class="soon"><div><b>More coming soon</b>Want this style? Ask us.</div></div>`).join('')}</div>
   </section>`}).join('');
 
-$('#filters').innerHTML=`<button class="fb on" data-f="all">All work<small>${VIDEOS.length}</small></button>`+
+$('#filters').innerHTML=`<button class="fb on" data-f="all">All work<small>${new Set(VIDEOS.map(x=>x.v)).size}</small></button>`+
   GROUPS.map(g=>`<button class="fb" data-f="${g.id}">${esc(g.name)}<small>${VIDEOS.filter(x=>x.g===g.id).length}</small></button>`).join('');
 $('#service').innerHTML=GROUPS.filter(g=>g.id!=='client').map(g=>`<option>${esc(g.name)}</option>`).join('')+'<option>Website Design</option><option>Not sure yet</option>';
 
